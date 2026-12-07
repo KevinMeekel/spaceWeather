@@ -2,397 +2,6 @@
   "flares": [],
   "cmes": [
     {
-      "activityID": "2026-11-29T01:38:00-CME-001",
-      "catalog": "M2M_CATALOG",
-      "startTime": "2026-11-29T01:38Z",
-      "instruments": [
-        {
-          "displayName": "STEREO A: SECCHI/COR2"
-        },
-        {
-          "displayName": "GOES: CCOR-1"
-        }
-      ],
-      "sourceLocation": "",
-      "activeRegionNum": null,
-      "note": "Faint CME observed to the SW in STEREO A COR2 and SE in GOES CCOR-1 (heavily pylon obscured), not observed in SOHO LASCO C2/C3 due to a real time data gap beginning at 2026-11-29T01:42Z. No source is observed in available SDO AIA, GOES SUVI, or STEREO A EUVI imagery, and is likely far-sided.",
-      "morphologyKeywords": [
-        "Other"
-      ],
-      "sourceSignatureKeywords": [],
-      "generalNoteKeywords": [
-        "Faint event; may affect type assignment",
-        "Data gap"
-      ],
-      "cmeAnalyses": [
-        {
-          "isMostAccurate": true,
-          "levelOfData": 0,
-          "time21_5": "2026-11-29T11:36Z",
-          "latitude": -52,
-          "longitude": -130,
-          "halfAngle": 26,
-          "speed": 404,
-          "type": "S",
-          "featureCode": "LE",
-          "imageType": "running difference",
-          "measurementTechnique": "SWPC_CAT",
-          "note": "Triangulation between GOES CCOR-1 and STEREO A COR2.",
-          "minorHalfWidth": null,
-          "speedMeasuredAtHeight": 14.2,
-          "tilt": null,
-          "submissionTime": "2026-11-29T17:03Z",
-          "link": "https://ccmc.gsfc.nasa.gov/DONKI/view/CMEAnalysis/49865/-1",
-          "enlilList": []
-        }
-      ],
-      "linkedEvents": null,
-      "sentNotifications": null,
-      "link": "https://ccmc.gsfc.nasa.gov/DONKI/view/CME/49864/-1",
-      "submissionTime": "2026-11-29T17:02Z",
-      "versionId": 1
-    },
-    {
-      "activityID": "2026-11-29T02:09:00-CME-001",
-      "catalog": "M2M_CATALOG",
-      "startTime": "2026-11-29T02:09Z",
-      "instruments": [
-        {
-          "displayName": "STEREO A: SECCHI/COR2"
-        }
-      ],
-      "sourceLocation": "",
-      "activeRegionNum": null,
-      "note": "CME observed to the SW only in STEREO A COR2; not observed in GOES CCOR-1, and not observed in SOHO LASCO C2/C3 due to a real time data gap beginning at 2026-11-29T01:42Z. The source is likely far-sided and unclear, only potentially visible as a single frame of west limb prominence brightening in STEREO A EUVI 304 at 2026-11-29T01:15Z, with another similar brightening at 2026-11-29T02:45Z though past the first CME observation. However, gaps in STEREO A COR2 coverage at the start of this event complicate tracking of source timing with observed leading edge, and 02:09Z could be too early.",
-      "morphologyKeywords": [
-        "Other"
-      ],
-      "sourceSignatureKeywords": [
-        "Brightening"
-      ],
-      "generalNoteKeywords": [
-        "Faint event; may affect type assignment",
-        "Data gap"
-      ],
-      "cmeAnalyses": [
-        {
-          "isMostAccurate": true,
-          "levelOfData": 0,
-          "time21_5": "2026-11-29T09:26Z",
-          "latitude": -18,
-          "longitude": null,
-          "halfAngle": 10,
-          "speed": 460,
-          "type": "S",
-          "featureCode": "LE",
-          "imageType": "running difference",
-          "measurementTechnique": "Plane-of-sky",
-          "note": "STEREO A plane-of-sky, taken at W162.0 with STEREO A at W72.0. Half width is slightly less than 10 degrees.",
-          "minorHalfWidth": null,
-          "speedMeasuredAtHeight": 12.6,
-          "tilt": null,
-          "submissionTime": "2026-11-29T17:45Z",
-          "link": "https://ccmc.gsfc.nasa.gov/DONKI/view/CMEAnalysis/49867/-1",
-          "enlilList": []
-        }
-      ],
-      "linkedEvents": null,
-      "sentNotifications": null,
-      "link": "https://ccmc.gsfc.nasa.gov/DONKI/view/CME/49866/-1",
-      "submissionTime": "2026-11-29T17:43Z",
-      "versionId": 1
-    },
-    {
-      "activityID": "2026-11-29T06:09:00-CME-001",
-      "catalog": "M2M_CATALOG",
-      "startTime": "2026-11-29T06:09Z",
-      "instruments": [
-        {
-          "displayName": "STEREO A: SECCHI/COR2"
-        },
-        {
-          "displayName": "GOES: CCOR-1"
-        }
-      ],
-      "sourceLocation": "",
-      "activeRegionNum": null,
-      "note": "CME to the SW in STEREO A COR2 and GOES CCOR-1, not observed in SOHO LASCO C2/C3 due to a real time data gap beginning at 2026-11-29T01:42Z. The source is unclear; it may be observed as prominence brightening on the W limb of STEREO A EUVI 304 starting 2026-11-29T05:45Z, but that appears related to the larger filament responsible for CME 2026-11-29T06:23Z rather than a separate event.",
-      "morphologyKeywords": [
-        "Other"
-      ],
-      "sourceSignatureKeywords": [
-        "Brightening"
-      ],
-      "generalNoteKeywords": [
-        "Faint event; may affect type assignment",
-        "Data gap"
-      ],
-      "cmeAnalyses": [
-        {
-          "isMostAccurate": true,
-          "levelOfData": 0,
-          "time21_5": "2026-11-29T14:16Z",
-          "latitude": -20,
-          "longitude": 147,
-          "halfAngle": 14,
-          "speed": 430,
-          "type": "S",
-          "featureCode": "LE",
-          "imageType": "running difference",
-          "measurementTechnique": "SWPC_CAT",
-          "note": "Triangulation between GOES CCOR-1 and STEREO A COR2.",
-          "minorHalfWidth": null,
-          "speedMeasuredAtHeight": 12.2,
-          "tilt": null,
-          "submissionTime": "2026-11-29T18:08Z",
-          "link": "https://ccmc.gsfc.nasa.gov/DONKI/view/CMEAnalysis/49869/-1",
-          "enlilList": [
-            {
-              "modelCompletionTime": "2026-11-29T18:21Z",
-              "au": 2,
-              "estimatedShockArrivalTime": null,
-              "isEarthGB": false,
-              "isEarthMinorImpact": false,
-              "rmin_re": null,
-              "kp_18": null,
-              "kp_90": null,
-              "kp_135": null,
-              "kp_180": null,
-              "estimatedDuration": null,
-              "link": "https://ccmc.gsfc.nasa.gov/DONKI/view/WSA-ENLIL/49870/-1",
-              "impactList": [],
-              "simulationOutputLinks": [
-                "https://iswa.gsfc.nasa.gov/api/redirect?filename=20261129_141600_2.0_anim.tim-den-Stereo_A.gif",
-                "https://iswa.gsfc.nasa.gov/api/redirect?filename=20261129_141600_2.0_anim.tim-den.gif",
-                "https://iswa.gsfc.nasa.gov/api/redirect?filename=20261129_141600_2.0_anim.tim-vel-Stereo_A.gif",
-                "https://iswa.gsfc.nasa.gov/api/redirect?filename=20261129_141600_2.0_anim.tim-vel.gif",
-                "https://iswa.gsfc.nasa.gov/api/redirect?filename=20261129_141600_2.0_ENLIL_CONE_Bepi_timeline.gif",
-                "https://iswa.gsfc.nasa.gov/api/redirect?filename=20261129_141600_2.0_ENLIL_CONE_EuropaClippr_timeline.gif",
-                "https://iswa.gsfc.nasa.gov/api/redirect?filename=20261129_141600_2.0_ENLIL_CONE_Juice_timeline.gif",
-                "https://iswa.gsfc.nasa.gov/api/redirect?filename=20261129_141600_2.0_ENLIL_CONE_Kp_timeline.gif",
-                "https://iswa.gsfc.nasa.gov/api/redirect?filename=20261129_141600_2.0_ENLIL_CONE_Mars_timeline.gif",
-                "https://iswa.gsfc.nasa.gov/api/redirect?filename=20261129_141600_2.0_ENLIL_CONE_Merc_timeline.gif",
-                "https://iswa.gsfc.nasa.gov/api/redirect?filename=20261129_141600_2.0_ENLIL_CONE_Osiris_timeline.gif",
-                "https://iswa.gsfc.nasa.gov/api/redirect?filename=20261129_141600_2.0_ENLIL_CONE_Psyche_timeline.gif",
-                "https://iswa.gsfc.nasa.gov/api/redirect?filename=20261129_141600_2.0_ENLIL_CONE_SolO_timeline.gif",
-                "https://iswa.gsfc.nasa.gov/api/redirect?filename=20261129_141600_2.0_ENLIL_CONE_STA_timeline.gif",
-                "https://iswa.gsfc.nasa.gov/api/redirect?filename=20261129_141600_2.0_ENLIL_CONE_timeline.gif",
-                "https://iswa.gsfc.nasa.gov/api/redirect?filename=20261129_141600_2.0_ENLIL_CONE_Venus_timeline.gif"
-              ],
-              "cmeIDs": [
-                "2026-11-29T06:09:00-CME-001"
-              ]
-            }
-          ]
-        }
-      ],
-      "linkedEvents": null,
-      "sentNotifications": null,
-      "link": "https://ccmc.gsfc.nasa.gov/DONKI/view/CME/49868/-1",
-      "submissionTime": "2026-11-29T18:05Z",
-      "versionId": 1
-    },
-    {
-      "activityID": "2026-11-29T06:23:00-CME-001",
-      "catalog": "M2M_CATALOG",
-      "startTime": "2026-11-29T06:23Z",
-      "instruments": [
-        {
-          "displayName": "STEREO A: SECCHI/COR2"
-        },
-        {
-          "displayName": "GOES: CCOR-1"
-        }
-      ],
-      "sourceLocation": "",
-      "activeRegionNum": null,
-      "note": "CME observed to the NW in GOES CCOR-1 and STEREO A COR2, not observed in SOHO LASCO C2/C3 due to a real time data gap beginning at 2026-11-29T01:42Z. The source is a far-sided filament eruption, observed as the filament ejecta and field line movement over the NW limb in SDO AIA 171/193/304 and GOES SUVI 171/195/284/304, lifting as early as 2026-11-29T00:00Z and more eruptively lifting off after 2026-11-29T03:30Z. Also observed to the NW in STEREO A EUVI 195/304.",
-      "morphologyKeywords": [
-        "Flux Rope"
-      ],
-      "sourceSignatureKeywords": [
-        "Filament eruption",
-        "Moving/Opening field lines"
-      ],
-      "generalNoteKeywords": [
-        "Front Bright front; may be evidence of pileup",
-        "Data gap",
-        "Bright emission (likely H-alpha emission)",
-        "Prominence material (filamentary structures)",
-        "Streamer Blowout following CME"
-      ],
-      "cmeAnalyses": [
-        {
-          "isMostAccurate": true,
-          "levelOfData": 0,
-          "time21_5": "2026-11-29T15:46Z",
-          "latitude": 35,
-          "longitude": 99,
-          "halfAngle": 31,
-          "speed": 375,
-          "type": "S",
-          "featureCode": "LE",
-          "imageType": "running difference",
-          "measurementTechnique": "SWPC_CAT",
-          "note": "Triangulation between GOES CCOR-1 and STEREO A COR2.",
-          "minorHalfWidth": null,
-          "speedMeasuredAtHeight": 13.3,
-          "tilt": null,
-          "submissionTime": "2026-11-29T16:06Z",
-          "link": "https://ccmc.gsfc.nasa.gov/DONKI/view/CMEAnalysis/49861/-1",
-          "enlilList": [
-            {
-              "modelCompletionTime": "2026-11-29T16:19Z",
-              "au": 2,
-              "estimatedShockArrivalTime": null,
-              "isEarthGB": false,
-              "isEarthMinorImpact": false,
-              "rmin_re": null,
-              "kp_18": null,
-              "kp_90": null,
-              "kp_135": null,
-              "kp_180": null,
-              "estimatedDuration": null,
-              "link": "https://ccmc.gsfc.nasa.gov/DONKI/view/WSA-ENLIL/49862/-1",
-              "impactList": [
-                {
-                  "location": "BepiColombo",
-                  "arrivalTime": "2026-11-30T16:00Z",
-                  "isGlancingBlow": true,
-                  "isMinorImpact": false
-                }
-              ],
-              "simulationOutputLinks": [
-                "https://iswa.gsfc.nasa.gov/api/redirect?filename=20261129_154600_2.0_anim.tim-den-Stereo_A.gif",
-                "https://iswa.gsfc.nasa.gov/api/redirect?filename=20261129_154600_2.0_anim.tim-den.gif",
-                "https://iswa.gsfc.nasa.gov/api/redirect?filename=20261129_154600_2.0_anim.tim-vel-Stereo_A.gif",
-                "https://iswa.gsfc.nasa.gov/api/redirect?filename=20261129_154600_2.0_anim.tim-vel.gif",
-                "https://iswa.gsfc.nasa.gov/api/redirect?filename=20261129_154600_2.0_ENLIL_CONE_Bepi_timeline.gif",
-                "https://iswa.gsfc.nasa.gov/api/redirect?filename=20261129_154600_2.0_ENLIL_CONE_EuropaClippr_timeline.gif",
-                "https://iswa.gsfc.nasa.gov/api/redirect?filename=20261129_154600_2.0_ENLIL_CONE_Juice_timeline.gif",
-                "https://iswa.gsfc.nasa.gov/api/redirect?filename=20261129_154600_2.0_ENLIL_CONE_Kp_timeline.gif",
-                "https://iswa.gsfc.nasa.gov/api/redirect?filename=20261129_154600_2.0_ENLIL_CONE_Mars_timeline.gif",
-                "https://iswa.gsfc.nasa.gov/api/redirect?filename=20261129_154600_2.0_ENLIL_CONE_Merc_timeline.gif",
-                "https://iswa.gsfc.nasa.gov/api/redirect?filename=20261129_154600_2.0_ENLIL_CONE_Osiris_timeline.gif",
-                "https://iswa.gsfc.nasa.gov/api/redirect?filename=20261129_154600_2.0_ENLIL_CONE_Psyche_timeline.gif",
-                "https://iswa.gsfc.nasa.gov/api/redirect?filename=20261129_154600_2.0_ENLIL_CONE_SolO_timeline.gif",
-                "https://iswa.gsfc.nasa.gov/api/redirect?filename=20261129_154600_2.0_ENLIL_CONE_STA_timeline.gif",
-                "https://iswa.gsfc.nasa.gov/api/redirect?filename=20261129_154600_2.0_ENLIL_CONE_timeline.gif",
-                "https://iswa.gsfc.nasa.gov/api/redirect?filename=20261129_154600_2.0_ENLIL_CONE_Venus_timeline.gif"
-              ],
-              "cmeIDs": [
-                "2026-11-29T06:23:00-CME-001"
-              ]
-            }
-          ]
-        }
-      ],
-      "linkedEvents": null,
-      "sentNotifications": null,
-      "link": "https://ccmc.gsfc.nasa.gov/DONKI/view/CME/49860/-1",
-      "submissionTime": "2026-11-29T17:02Z",
-      "versionId": 2
-    },
-    {
-      "activityID": "2026-11-29T18:30:00-CME-001",
-      "catalog": "M2M_CATALOG",
-      "startTime": "2026-11-29T18:30Z",
-      "instruments": [
-        {
-          "displayName": "GOES: CCOR-1"
-        }
-      ],
-      "sourceLocation": "",
-      "activeRegionNum": null,
-      "note": "CME first seen to the NW by GOES CCOR-1 beginning at 2026-11-29T18:30Z. This CME is not seen in STEREO A COR2 due to a data gap beginning at 2026-11-29T17:53Z and is blocked by the pylon in SOHO LASCO C3. The source of this event is likely far sided and can be seen as field line opening beyond the NW limb in SDO AIA 171 beginning at approx. 2026-11-29T17:20Z.",
-      "morphologyKeywords": [],
-      "sourceSignatureKeywords": [
-        "Moving/Opening field lines"
-      ],
-      "generalNoteKeywords": [
-        "Faint event; may affect type assignment",
-        "Data gap"
-      ],
-      "cmeAnalyses": [
-        {
-          "isMostAccurate": true,
-          "levelOfData": 0,
-          "time21_5": "2026-11-30T01:25Z",
-          "latitude": 39,
-          "longitude": null,
-          "halfAngle": 26,
-          "speed": 454,
-          "type": "S",
-          "featureCode": "LE",
-          "imageType": "running difference",
-          "measurementTechnique": "Plane-of-sky",
-          "note": "Plane-of-sky using a longitude of W90 due to far sided source location and lack of STEREO A COR2 to triangulate.",
-          "minorHalfWidth": null,
-          "speedMeasuredAtHeight": 8.3,
-          "tilt": null,
-          "submissionTime": "2026-11-29T21:54Z",
-          "link": "https://ccmc.gsfc.nasa.gov/DONKI/view/CMEAnalysis/49872/-1",
-          "enlilList": []
-        }
-      ],
-      "linkedEvents": null,
-      "sentNotifications": null,
-      "link": "https://ccmc.gsfc.nasa.gov/DONKI/view/CME/49871/-1",
-      "submissionTime": "2026-11-29T21:52Z",
-      "versionId": 1
-    },
-    {
-      "activityID": "2026-11-29T21:36:00-CME-001",
-      "catalog": "M2M_CATALOG",
-      "startTime": "2026-11-29T21:36Z",
-      "instruments": [
-        {
-          "displayName": "SOHO: LASCO/C2"
-        },
-        {
-          "displayName": "GOES: CCOR-1"
-        }
-      ],
-      "sourceLocation": "",
-      "activeRegionNum": null,
-      "note": "Narrow CME first seen to the NW by SOHO LASCO C2 beginning at 2026-11-29T21:36Z, as well as by GOES CCOR-1 in later frames. This CME is not seen in STEREO A COR2 due to a data gap beginning at 2026-11-29T17:53Z and is blocked by the pylon in SOHO LASCO C3. The source of this event is likely far sided and can be seen as field line opening in SDO AIA 171 beginning at approx. 2026-11-29T21:03Z.",
-      "morphologyKeywords": [],
-      "sourceSignatureKeywords": [
-        "Moving/Opening field lines"
-      ],
-      "generalNoteKeywords": [
-        "Faint event; may affect type assignment",
-        "Data gap"
-      ],
-      "cmeAnalyses": [
-        {
-          "isMostAccurate": true,
-          "levelOfData": 0,
-          "time21_5": "2026-11-30T07:43Z",
-          "latitude": 48,
-          "longitude": null,
-          "halfAngle": 14,
-          "speed": 355,
-          "type": "S",
-          "featureCode": "LE",
-          "imageType": "running difference",
-          "measurementTechnique": "Plane-of-sky",
-          "note": "Plane-of-sky using a longitude of W90 due to far sided source location and lack of STEREO A COR2 to triangulate.",
-          "minorHalfWidth": null,
-          "speedMeasuredAtHeight": 7.8,
-          "tilt": null,
-          "submissionTime": "2026-11-30T01:18Z",
-          "link": "https://ccmc.gsfc.nasa.gov/DONKI/view/CMEAnalysis/49874/-1",
-          "enlilList": []
-        }
-      ],
-      "linkedEvents": null,
-      "sentNotifications": null,
-      "link": "https://ccmc.gsfc.nasa.gov/DONKI/view/CME/49873/-1",
-      "submissionTime": "2026-11-30T01:15Z",
-      "versionId": 1
-    },
-    {
       "activityID": "2026-11-30T01:36:00-CME-001",
       "catalog": "M2M_CATALOG",
       "startTime": "2026-11-30T01:36Z",
@@ -698,10 +307,10 @@
           "displayName": "SOHO: LASCO/C2"
         },
         {
-          "displayName": "SOHO: LASCO/C3"
+          "displayName": "GOES: CCOR-1"
         },
         {
-          "displayName": "GOES: CCOR-1"
+          "displayName": "SOHO: LASCO/C3"
         }
       ],
       "sourceLocation": "N20W18",
@@ -789,10 +398,10 @@
           "displayName": "SOHO: LASCO/C3"
         },
         {
-          "displayName": "GOES: CCOR-1"
+          "displayName": "STEREO A: SECCHI/COR2"
         },
         {
-          "displayName": "STEREO A: SECCHI/COR2"
+          "displayName": "GOES: CCOR-1"
         }
       ],
       "sourceLocation": "S11E25",
@@ -977,13 +586,13 @@
           "displayName": "SOHO: LASCO/C2"
         },
         {
-          "displayName": "SOHO: LASCO/C3"
-        },
-        {
           "displayName": "STEREO A: SECCHI/COR2"
         },
         {
           "displayName": "GOES: CCOR-1"
+        },
+        {
+          "displayName": "SOHO: LASCO/C3"
         }
       ],
       "sourceLocation": "",
@@ -1231,10 +840,10 @@
           "displayName": "SOHO: LASCO/C3"
         },
         {
-          "displayName": "STEREO A: SECCHI/COR2"
+          "displayName": "GOES: CCOR-1"
         },
         {
-          "displayName": "GOES: CCOR-1"
+          "displayName": "STEREO A: SECCHI/COR2"
         }
       ],
       "sourceLocation": "",
@@ -1666,12 +1275,15 @@
           "displayName": "SOHO: LASCO/C2"
         },
         {
+          "displayName": "STEREO A: SECCHI/COR2"
+        },
+        {
           "displayName": "GOES: CCOR-1"
         }
       ],
       "sourceLocation": "S16W37",
       "activeRegionNum": 14589,
-      "note": "Narrow CME with a pointy front seen to the SW in SOHO LASCO C2 and in GOES CCOR-1 coronagraphs. Its source is the C1.5-class flare from AR 4589 (S16W37) peaking at 2026-12-05T22:54Z. The flare was associated with an eruption seen in SDO AIA 193 as long area of dimming to the S of the flare and as post-eruptive arcades.",
+      "note": "Narrow CME with a pointy front seen to the SW in SOHO LASCO C2 and in GOES CCOR-1 coronagraphs. This event is visible to the southeast in STEREO A COR2 imagery following a data gap from 2026-12-05T16:53Z to 2026-12-06T02:23Z. Its source is the C1.5-class flare from AR 4589 (S16W37) peaking at 2026-12-05T22:54Z. The flare was associated with an eruption seen in SDO AIA 193 as long area of dimming to the S of the flare and as post-eruptive arcades.",
       "morphologyKeywords": [
         "Jet"
       ],
@@ -1685,7 +1297,7 @@
       ],
       "cmeAnalyses": [
         {
-          "isMostAccurate": true,
+          "isMostAccurate": false,
           "levelOfData": 0,
           "time21_5": "2026-12-06T04:26Z",
           "latitude": -27,
@@ -1747,12 +1359,513 @@
               ]
             }
           ]
+        },
+        {
+          "isMostAccurate": true,
+          "levelOfData": 0,
+          "time21_5": "2026-12-06T03:40Z",
+          "latitude": -22,
+          "longitude": 34,
+          "halfAngle": 23,
+          "speed": 789,
+          "type": "C",
+          "featureCode": "LE",
+          "imageType": "running difference",
+          "measurementTechnique": "SWPC_CAT",
+          "note": "Updated measurement based on the approximate source location and best fit between SOHO LASCO C3 and STEREO A COR2 imagery.",
+          "minorHalfWidth": null,
+          "speedMeasuredAtHeight": 19.3,
+          "tilt": null,
+          "submissionTime": "2026-12-06T13:27Z",
+          "link": "https://ccmc.gsfc.nasa.gov/DONKI/view/CMEAnalysis/49937/-1",
+          "enlilList": [
+            {
+              "modelCompletionTime": "2026-12-06T13:42Z",
+              "au": 2,
+              "estimatedShockArrivalTime": "2026-12-09T06:00Z",
+              "isEarthGB": true,
+              "isEarthMinorImpact": false,
+              "rmin_re": null,
+              "kp_18": null,
+              "kp_90": 2,
+              "kp_135": 3,
+              "kp_180": 4,
+              "estimatedDuration": null,
+              "link": "https://ccmc.gsfc.nasa.gov/DONKI/view/WSA-ENLIL/49938/-1",
+              "impactList": [
+                {
+                  "location": "Europa Clipper",
+                  "arrivalTime": "2026-12-09T09:00Z",
+                  "isGlancingBlow": true,
+                  "isMinorImpact": false
+                },
+                {
+                  "location": "Juice",
+                  "arrivalTime": "2026-12-08T11:02Z",
+                  "isGlancingBlow": false,
+                  "isMinorImpact": false
+                },
+                {
+                  "location": "Mars",
+                  "arrivalTime": "2026-12-10T10:00Z",
+                  "isGlancingBlow": false,
+                  "isMinorImpact": true
+                },
+                {
+                  "location": "Psyche",
+                  "arrivalTime": "2026-12-11T10:00Z",
+                  "isGlancingBlow": false,
+                  "isMinorImpact": true
+                },
+                {
+                  "location": "Solar Orbiter",
+                  "arrivalTime": "2026-12-08T05:11Z",
+                  "isGlancingBlow": false,
+                  "isMinorImpact": false
+                },
+                {
+                  "location": "STEREO A",
+                  "arrivalTime": "2026-12-08T13:00Z",
+                  "isGlancingBlow": true,
+                  "isMinorImpact": false
+                }
+              ],
+              "simulationOutputLinks": [
+                "https://iswa.gsfc.nasa.gov/api/redirect?filename=20261206_034000_2.0_anim.tim-den-Stereo_A.gif",
+                "https://iswa.gsfc.nasa.gov/api/redirect?filename=20261206_034000_2.0_anim.tim-den.gif",
+                "https://iswa.gsfc.nasa.gov/api/redirect?filename=20261206_034000_2.0_anim.tim-vel-Stereo_A.gif",
+                "https://iswa.gsfc.nasa.gov/api/redirect?filename=20261206_034000_2.0_anim.tim-vel.gif",
+                "https://iswa.gsfc.nasa.gov/api/redirect?filename=20261206_034000_2.0_ENLIL_CONE_Bepi_timeline.gif",
+                "https://iswa.gsfc.nasa.gov/api/redirect?filename=20261206_034000_2.0_ENLIL_CONE_EuropaClippr_timeline.gif",
+                "https://iswa.gsfc.nasa.gov/api/redirect?filename=20261206_034000_2.0_ENLIL_CONE_Juice_timeline.gif",
+                "https://iswa.gsfc.nasa.gov/api/redirect?filename=20261206_034000_2.0_ENLIL_CONE_Kp_timeline.gif",
+                "https://iswa.gsfc.nasa.gov/api/redirect?filename=20261206_034000_2.0_ENLIL_CONE_Mars_timeline.gif",
+                "https://iswa.gsfc.nasa.gov/api/redirect?filename=20261206_034000_2.0_ENLIL_CONE_Merc_timeline.gif",
+                "https://iswa.gsfc.nasa.gov/api/redirect?filename=20261206_034000_2.0_ENLIL_CONE_Osiris_timeline.gif",
+                "https://iswa.gsfc.nasa.gov/api/redirect?filename=20261206_034000_2.0_ENLIL_CONE_Psyche_timeline.gif",
+                "https://iswa.gsfc.nasa.gov/api/redirect?filename=20261206_034000_2.0_ENLIL_CONE_SolO_timeline.gif",
+                "https://iswa.gsfc.nasa.gov/api/redirect?filename=20261206_034000_2.0_ENLIL_CONE_STA_timeline.gif",
+                "https://iswa.gsfc.nasa.gov/api/redirect?filename=20261206_034000_2.0_ENLIL_CONE_timeline.gif",
+                "https://iswa.gsfc.nasa.gov/api/redirect?filename=20261206_034000_2.0_ENLIL_CONE_Venus_timeline.gif"
+              ],
+              "cmeIDs": [
+                "2026-12-06T00:00:00-CME-001"
+              ]
+            },
+            {
+              "modelCompletionTime": "2026-12-06T14:22Z",
+              "au": 5.5,
+              "estimatedShockArrivalTime": "2026-12-09T06:00Z",
+              "isEarthGB": true,
+              "isEarthMinorImpact": false,
+              "rmin_re": null,
+              "kp_18": null,
+              "kp_90": 2,
+              "kp_135": 3,
+              "kp_180": 4,
+              "estimatedDuration": null,
+              "link": "https://ccmc.gsfc.nasa.gov/DONKI/view/WSA-ENLIL/49941/-1",
+              "impactList": [
+                {
+                  "location": "Europa Clipper",
+                  "arrivalTime": "2026-12-09T09:00Z",
+                  "isGlancingBlow": true,
+                  "isMinorImpact": false
+                },
+                {
+                  "location": "Juice",
+                  "arrivalTime": "2026-12-08T15:59Z",
+                  "isGlancingBlow": false,
+                  "isMinorImpact": false
+                },
+                {
+                  "location": "Juno",
+                  "arrivalTime": "2026-12-23T06:00Z",
+                  "isGlancingBlow": true,
+                  "isMinorImpact": false
+                },
+                {
+                  "location": "Mars",
+                  "arrivalTime": "2026-12-10T10:00Z",
+                  "isGlancingBlow": false,
+                  "isMinorImpact": true
+                },
+                {
+                  "location": "Psyche",
+                  "arrivalTime": "2026-12-11T10:00Z",
+                  "isGlancingBlow": false,
+                  "isMinorImpact": true
+                },
+                {
+                  "location": "Solar Orbiter",
+                  "arrivalTime": "2026-12-08T09:15Z",
+                  "isGlancingBlow": false,
+                  "isMinorImpact": false
+                },
+                {
+                  "location": "STEREO A",
+                  "arrivalTime": "2026-12-08T13:00Z",
+                  "isGlancingBlow": true,
+                  "isMinorImpact": false
+                }
+              ],
+              "simulationOutputLinks": [
+                "https://iswa.gsfc.nasa.gov/api/redirect?filename=20261206_034000_5.5_anim.tim-den-Stereo_A.gif",
+                "https://iswa.gsfc.nasa.gov/api/redirect?filename=20261206_034000_5.5_anim.tim-den.gif",
+                "https://iswa.gsfc.nasa.gov/api/redirect?filename=20261206_034000_5.5_anim.tim-vel-Stereo_A.gif",
+                "https://iswa.gsfc.nasa.gov/api/redirect?filename=20261206_034000_5.5_anim.tim-vel.gif",
+                "https://iswa.gsfc.nasa.gov/api/redirect?filename=20261206_034000_5.5_ENLIL_CONE_Bepi_timeline.gif",
+                "https://iswa.gsfc.nasa.gov/api/redirect?filename=20261206_034000_5.5_ENLIL_CONE_EuropaClippr_timeline.gif",
+                "https://iswa.gsfc.nasa.gov/api/redirect?filename=20261206_034000_5.5_ENLIL_CONE_Juice_timeline.gif",
+                "https://iswa.gsfc.nasa.gov/api/redirect?filename=20261206_034000_5.5_ENLIL_CONE_Juno_timeline.gif",
+                "https://iswa.gsfc.nasa.gov/api/redirect?filename=20261206_034000_5.5_ENLIL_CONE_Kp_timeline.gif",
+                "https://iswa.gsfc.nasa.gov/api/redirect?filename=20261206_034000_5.5_ENLIL_CONE_Lucy_timeline.gif",
+                "https://iswa.gsfc.nasa.gov/api/redirect?filename=20261206_034000_5.5_ENLIL_CONE_Mars_timeline.gif",
+                "https://iswa.gsfc.nasa.gov/api/redirect?filename=20261206_034000_5.5_ENLIL_CONE_Merc_timeline.gif",
+                "https://iswa.gsfc.nasa.gov/api/redirect?filename=20261206_034000_5.5_ENLIL_CONE_Osiris_timeline.gif",
+                "https://iswa.gsfc.nasa.gov/api/redirect?filename=20261206_034000_5.5_ENLIL_CONE_Psyche_timeline.gif",
+                "https://iswa.gsfc.nasa.gov/api/redirect?filename=20261206_034000_5.5_ENLIL_CONE_SolO_timeline.gif",
+                "https://iswa.gsfc.nasa.gov/api/redirect?filename=20261206_034000_5.5_ENLIL_CONE_STA_timeline.gif",
+                "https://iswa.gsfc.nasa.gov/api/redirect?filename=20261206_034000_5.5_ENLIL_CONE_timeline.gif",
+                "https://iswa.gsfc.nasa.gov/api/redirect?filename=20261206_034000_5.5_ENLIL_CONE_Venus_timeline.gif"
+              ],
+              "cmeIDs": [
+                "2026-12-06T00:00:00-CME-001"
+              ]
+            }
+          ]
+        }
+      ],
+      "linkedEvents": [
+        {
+          "activityID": "2026-12-05T22:26:00-FLR-001"
+        }
+      ],
+      "sentNotifications": [
+        {
+          "messageID": "20261206-AL-001",
+          "messageIssueTime": "2026-12-06T14:35Z",
+          "messageURL": "https://ccmc.gsfc.nasa.gov/DONKI/view/Alert/49942/1"
+        }
+      ],
+      "link": "https://ccmc.gsfc.nasa.gov/DONKI/view/CME/49934/-1",
+      "submissionTime": "2026-12-06T13:28Z",
+      "versionId": 2
+    },
+    {
+      "activityID": "2026-12-06T11:48:00-CME-001",
+      "catalog": "M2M_CATALOG",
+      "startTime": "2026-12-06T11:48Z",
+      "instruments": [
+        {
+          "displayName": "SOHO: LASCO/C2"
+        },
+        {
+          "displayName": "SOHO: LASCO/C3"
+        },
+        {
+          "displayName": "STEREO A: SECCHI/COR2"
+        },
+        {
+          "displayName": "GOES: CCOR-1"
+        }
+      ],
+      "sourceLocation": "N16E43",
+      "activeRegionNum": null,
+      "note": "This CME is visible to the northeast in SOHO LASCO C2/C3, GOES CCOR-1, and STEREO A COR2 imagery. The source is likely related to an eruption from N16E43 starting around 2026-12-06T11:00Z seen in SDO AIA 131/193/304, GOES SUVI 131/195/304, and STEREO A EUVI 195/304 imagery.",
+      "morphologyKeywords": [],
+      "sourceSignatureKeywords": [
+        "Brightening"
+      ],
+      "generalNoteKeywords": [],
+      "cmeAnalyses": [
+        {
+          "isMostAccurate": true,
+          "levelOfData": 0,
+          "time21_5": "2026-12-06T19:51Z",
+          "latitude": 55,
+          "longitude": -46,
+          "halfAngle": 10,
+          "speed": 418,
+          "type": "S",
+          "featureCode": "LE",
+          "imageType": "running difference",
+          "measurementTechnique": "SWPC_CAT",
+          "note": "Measurement based on the approximate source location and best fit between SOHO LASCO C3 and STEREO A COR2 imagery.",
+          "minorHalfWidth": null,
+          "speedMeasuredAtHeight": 8.2,
+          "tilt": null,
+          "submissionTime": "2026-12-06T14:24Z",
+          "link": "https://ccmc.gsfc.nasa.gov/DONKI/view/CMEAnalysis/49940/-1",
+          "enlilList": []
         }
       ],
       "linkedEvents": null,
       "sentNotifications": null,
-      "link": "https://ccmc.gsfc.nasa.gov/DONKI/view/CME/49934/-1",
-      "submissionTime": "2026-12-06T02:05Z",
+      "link": "https://ccmc.gsfc.nasa.gov/DONKI/view/CME/49939/-1",
+      "submissionTime": "2026-12-06T14:22Z",
+      "versionId": 1
+    },
+    {
+      "activityID": "2026-12-06T12:00:00-CME-001",
+      "catalog": "M2M_CATALOG",
+      "startTime": "2026-12-06T12:00Z",
+      "instruments": [
+        {
+          "displayName": "SOHO: LASCO/C2"
+        },
+        {
+          "displayName": "SOHO: LASCO/C3"
+        },
+        {
+          "displayName": "STEREO A: SECCHI/COR2"
+        },
+        {
+          "displayName": "GOES: CCOR-1"
+        }
+      ],
+      "sourceLocation": "",
+      "activeRegionNum": null,
+      "note": "This event is visible to the southeast in SOHO LASCO C2/C3 and GOES CCOR-1, and to the southwest in STEREO A COR2 imagery. The source is likely a far-sided filament eruption which lifts off from beyond the southeast limb starting around 2026-12-06T11:25Z seen in SDO AIA 304 and GOES SUVI 284/304 imagery. This eruption is also visible in STEREO A EUVI 304 imagery at this time from beyond the southwest limb.",
+      "morphologyKeywords": [],
+      "sourceSignatureKeywords": [
+        "Filament eruption"
+      ],
+      "generalNoteKeywords": [],
+      "cmeAnalyses": [
+        {
+          "isMostAccurate": true,
+          "levelOfData": 0,
+          "time21_5": "2026-12-06T19:14Z",
+          "latitude": -5,
+          "longitude": -144,
+          "halfAngle": 37,
+          "speed": 481,
+          "type": "S",
+          "featureCode": "LE",
+          "imageType": "running difference",
+          "measurementTechnique": "SWPC_CAT",
+          "note": "Measurement based on the best fit between SOHO LASCO C2 and STEREO A COR2 imagery",
+          "minorHalfWidth": null,
+          "speedMeasuredAtHeight": 13.9,
+          "tilt": null,
+          "submissionTime": "2026-12-06T16:38Z",
+          "link": "https://ccmc.gsfc.nasa.gov/DONKI/view/CMEAnalysis/49945/-1",
+          "enlilList": [
+            {
+              "modelCompletionTime": "2026-12-06T16:53Z",
+              "au": 2,
+              "estimatedShockArrivalTime": null,
+              "isEarthGB": false,
+              "isEarthMinorImpact": false,
+              "rmin_re": null,
+              "kp_18": null,
+              "kp_90": null,
+              "kp_135": null,
+              "kp_180": null,
+              "estimatedDuration": null,
+              "link": "https://ccmc.gsfc.nasa.gov/DONKI/view/WSA-ENLIL/49946/-1",
+              "impactList": [],
+              "simulationOutputLinks": [
+                "https://iswa.gsfc.nasa.gov/api/redirect?filename=20261206_191400_2.0_anim.tim-den-Stereo_A.gif",
+                "https://iswa.gsfc.nasa.gov/api/redirect?filename=20261206_191400_2.0_anim.tim-den.gif",
+                "https://iswa.gsfc.nasa.gov/api/redirect?filename=20261206_191400_2.0_anim.tim-vel-Stereo_A.gif",
+                "https://iswa.gsfc.nasa.gov/api/redirect?filename=20261206_191400_2.0_anim.tim-vel.gif",
+                "https://iswa.gsfc.nasa.gov/api/redirect?filename=20261206_191400_2.0_ENLIL_CONE_Bepi_timeline.gif",
+                "https://iswa.gsfc.nasa.gov/api/redirect?filename=20261206_191400_2.0_ENLIL_CONE_EuropaClippr_timeline.gif",
+                "https://iswa.gsfc.nasa.gov/api/redirect?filename=20261206_191400_2.0_ENLIL_CONE_Juice_timeline.gif",
+                "https://iswa.gsfc.nasa.gov/api/redirect?filename=20261206_191400_2.0_ENLIL_CONE_Kp_timeline.gif",
+                "https://iswa.gsfc.nasa.gov/api/redirect?filename=20261206_191400_2.0_ENLIL_CONE_Mars_timeline.gif",
+                "https://iswa.gsfc.nasa.gov/api/redirect?filename=20261206_191400_2.0_ENLIL_CONE_Merc_timeline.gif",
+                "https://iswa.gsfc.nasa.gov/api/redirect?filename=20261206_191400_2.0_ENLIL_CONE_Osiris_timeline.gif",
+                "https://iswa.gsfc.nasa.gov/api/redirect?filename=20261206_191400_2.0_ENLIL_CONE_Psyche_timeline.gif",
+                "https://iswa.gsfc.nasa.gov/api/redirect?filename=20261206_191400_2.0_ENLIL_CONE_SolO_timeline.gif",
+                "https://iswa.gsfc.nasa.gov/api/redirect?filename=20261206_191400_2.0_ENLIL_CONE_STA_timeline.gif",
+                "https://iswa.gsfc.nasa.gov/api/redirect?filename=20261206_191400_2.0_ENLIL_CONE_timeline.gif",
+                "https://iswa.gsfc.nasa.gov/api/redirect?filename=20261206_191400_2.0_ENLIL_CONE_Venus_timeline.gif"
+              ],
+              "cmeIDs": [
+                "2026-12-06T12:00:00-CME-001"
+              ]
+            }
+          ]
+        }
+      ],
+      "linkedEvents": null,
+      "sentNotifications": null,
+      "link": "https://ccmc.gsfc.nasa.gov/DONKI/view/CME/49944/-1",
+      "submissionTime": "2026-12-06T16:35Z",
+      "versionId": 1
+    },
+    {
+      "activityID": "2026-12-06T18:36:00-CME-001",
+      "catalog": "M2M_CATALOG",
+      "startTime": "2026-12-06T18:36Z",
+      "instruments": [
+        {
+          "displayName": "SOHO: LASCO/C2"
+        },
+        {
+          "displayName": "SOHO: LASCO/C3"
+        },
+        {
+          "displayName": "GOES: CCOR-1"
+        }
+      ],
+      "sourceLocation": "",
+      "activeRegionNum": null,
+      "note": "Faint CME observed to the W in SOHO LASCO C2/C3 and GOES CCOR-1, not seen in STEREO A COR2. No source is observed for this event.",
+      "morphologyKeywords": [
+        "Other"
+      ],
+      "sourceSignatureKeywords": [],
+      "generalNoteKeywords": [
+        "Faint event; may affect type assignment",
+        "Data gap"
+      ],
+      "cmeAnalyses": [
+        {
+          "isMostAccurate": true,
+          "levelOfData": 0,
+          "time21_5": "2026-12-07T06:28Z",
+          "latitude": -5,
+          "longitude": null,
+          "halfAngle": 12,
+          "speed": 308,
+          "type": "S",
+          "featureCode": "LE",
+          "imageType": "running difference",
+          "measurementTechnique": "Plane-of-sky",
+          "note": "SOHO LASCO C2/C3 plane-of-sky due to the unobserved source and no STEREO A COR2 to triangulate. CME LE diffuse and faint.",
+          "minorHalfWidth": null,
+          "speedMeasuredAtHeight": 8.9,
+          "tilt": null,
+          "submissionTime": "2026-12-07T02:39Z",
+          "link": "https://ccmc.gsfc.nasa.gov/DONKI/view/CMEAnalysis/49952/-1",
+          "enlilList": []
+        }
+      ],
+      "linkedEvents": null,
+      "sentNotifications": null,
+      "link": "https://ccmc.gsfc.nasa.gov/DONKI/view/CME/49951/-1",
+      "submissionTime": "2026-12-07T02:37Z",
+      "versionId": 1
+    },
+    {
+      "activityID": "2026-12-06T18:38:00-CME-001",
+      "catalog": "M2M_CATALOG",
+      "startTime": "2026-12-06T18:38Z",
+      "instruments": [
+        {
+          "displayName": "STEREO A: SECCHI/COR2"
+        }
+      ],
+      "sourceLocation": "N15W08",
+      "activeRegionNum": null,
+      "note": "This CME is visible to the east in STEREO A COR2 imagery only. The source is an eruption and C1.4 flare centered near N15W08 starting around 2026-12-06T17:22Z as seen in SDO AIA 131/171/193/304, GOES SUVI 131/171/195/284/304, and STEREO A EUVI 195/304 imagery.",
+      "morphologyKeywords": [],
+      "sourceSignatureKeywords": [
+        "Flare"
+      ],
+      "generalNoteKeywords": [],
+      "cmeAnalyses": [
+        {
+          "isMostAccurate": true,
+          "levelOfData": 0,
+          "time21_5": "2026-12-07T07:12Z",
+          "latitude": 20,
+          "longitude": 8,
+          "halfAngle": 36,
+          "speed": 278,
+          "type": "S",
+          "featureCode": "LE",
+          "imageType": "running difference",
+          "measurementTechnique": "SWPC_CAT",
+          "note": "Measurement based on the source longitude. A triangulated measurement was not available due to lack of visibility in SOHO and GOES coronagraphs. The measured parameters may vary slightly as a result.",
+          "minorHalfWidth": null,
+          "speedMeasuredAtHeight": 4.9,
+          "tilt": null,
+          "submissionTime": "2026-12-06T20:15Z",
+          "link": "https://ccmc.gsfc.nasa.gov/DONKI/view/CMEAnalysis/49948/-1",
+          "enlilList": [
+            {
+              "modelCompletionTime": "2026-12-06T20:29Z",
+              "au": 2,
+              "estimatedShockArrivalTime": "2026-12-10T16:00Z",
+              "isEarthGB": false,
+              "isEarthMinorImpact": true,
+              "rmin_re": null,
+              "kp_18": null,
+              "kp_90": 2,
+              "kp_135": 3,
+              "kp_180": 3,
+              "estimatedDuration": null,
+              "link": "https://ccmc.gsfc.nasa.gov/DONKI/view/WSA-ENLIL/49950/-1",
+              "impactList": [
+                {
+                  "location": "Europa Clipper",
+                  "arrivalTime": "2026-12-10T18:00Z",
+                  "isGlancingBlow": false,
+                  "isMinorImpact": true
+                },
+                {
+                  "location": "Juice",
+                  "arrivalTime": "2026-12-10T16:00Z",
+                  "isGlancingBlow": false,
+                  "isMinorImpact": true
+                },
+                {
+                  "location": "Mars",
+                  "arrivalTime": "2026-12-13T14:00Z",
+                  "isGlancingBlow": true,
+                  "isMinorImpact": false
+                },
+                {
+                  "location": "OSIRIS-APEX",
+                  "arrivalTime": "2026-12-10T16:00Z",
+                  "isGlancingBlow": true,
+                  "isMinorImpact": false
+                },
+                {
+                  "location": "Solar Orbiter",
+                  "arrivalTime": "2026-12-10T04:00Z",
+                  "isGlancingBlow": false,
+                  "isMinorImpact": true
+                }
+              ],
+              "simulationOutputLinks": [
+                "https://iswa.gsfc.nasa.gov/api/redirect?filename=20261207_071200_2.0_anim.tim-den-Stereo_A.gif",
+                "https://iswa.gsfc.nasa.gov/api/redirect?filename=20261207_071200_2.0_anim.tim-den.gif",
+                "https://iswa.gsfc.nasa.gov/api/redirect?filename=20261207_071200_2.0_anim.tim-vel-Stereo_A.gif",
+                "https://iswa.gsfc.nasa.gov/api/redirect?filename=20261207_071200_2.0_anim.tim-vel.gif",
+                "https://iswa.gsfc.nasa.gov/api/redirect?filename=20261207_071200_2.0_ENLIL_CONE_Bepi_timeline.gif",
+                "https://iswa.gsfc.nasa.gov/api/redirect?filename=20261207_071200_2.0_ENLIL_CONE_EuropaClippr_timeline.gif",
+                "https://iswa.gsfc.nasa.gov/api/redirect?filename=20261207_071200_2.0_ENLIL_CONE_Juice_timeline.gif",
+                "https://iswa.gsfc.nasa.gov/api/redirect?filename=20261207_071200_2.0_ENLIL_CONE_Kp_timeline.gif",
+                "https://iswa.gsfc.nasa.gov/api/redirect?filename=20261207_071200_2.0_ENLIL_CONE_Mars_timeline.gif",
+                "https://iswa.gsfc.nasa.gov/api/redirect?filename=20261207_071200_2.0_ENLIL_CONE_Merc_timeline.gif",
+                "https://iswa.gsfc.nasa.gov/api/redirect?filename=20261207_071200_2.0_ENLIL_CONE_Osiris_timeline.gif",
+                "https://iswa.gsfc.nasa.gov/api/redirect?filename=20261207_071200_2.0_ENLIL_CONE_Psyche_timeline.gif",
+                "https://iswa.gsfc.nasa.gov/api/redirect?filename=20261207_071200_2.0_ENLIL_CONE_SolO_timeline.gif",
+                "https://iswa.gsfc.nasa.gov/api/redirect?filename=20261207_071200_2.0_ENLIL_CONE_STA_timeline.gif",
+                "https://iswa.gsfc.nasa.gov/api/redirect?filename=20261207_071200_2.0_ENLIL_CONE_timeline.gif",
+                "https://iswa.gsfc.nasa.gov/api/redirect?filename=20261207_071200_2.0_ENLIL_CONE_Venus_timeline.gif"
+              ],
+              "cmeIDs": [
+                "2026-12-06T18:38:00-CME-001"
+              ]
+            }
+          ]
+        }
+      ],
+      "linkedEvents": [
+        {
+          "activityID": "2026-12-06T17:17:00-FLR-001"
+        }
+      ],
+      "sentNotifications": null,
+      "link": "https://ccmc.gsfc.nasa.gov/DONKI/view/CME/49947/-1",
+      "submissionTime": "2026-12-06T20:13Z",
       "versionId": 1
     }
   ],
